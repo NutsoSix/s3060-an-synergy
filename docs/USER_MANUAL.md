@@ -1,18 +1,22 @@
 # s3060-AN-Synergy — User Manual
 
-Version 1.0.0 (SECTOR 3060 1.5.0 + FMX StemDrive 0.1.0 + the Aether NAM 0.12 model engines) ·
+Version 2.0.0 (SECTOR 3060 1.5.0 + Aether NAM 0.13.0, FMX StemDrive 0.1.0 inside it) ·
 Windows VST3 + Standalone · Built with Audio Plugin Coder (APC)
 
-s3060-AN-Synergy is SECTOR 3060 with two more machines built in:
+s3060-AN-Synergy is SECTOR 3060 with Aether NAM built in:
 
-- **AETHER NAM MORPH.** The bus model in the NAM MATRIX is now four Aether
-  NAM engines, slots **A B C D**, with a **MORPH** control that sweeps between
-  them. The NAM MATRIX gets an eighth target, **NAM MORPH**, so each pad hit
-  can push the morph. See §0.1.
-- **FMX STEMDRIVE.** The FMX StemDrive console (stem splitter, per-stem
-  0..+65 dB Gain and Drive, Flow `.fmx` Spaces and VST3s as inserts) runs
-  inside the plugin. It can take the whole 3060 bus or a track sent to the
-  plugin's **Stems In** input. See §0.2.
+- **AETHER NAM MORPH.** The bus model in the NAM MATRIX is four Aether NAM
+  engines, slots **A B C D**, with a **MORPH** control that sweeps between
+  them. The NAM MATRIX target **NAM MORPH** lets each pad hit push the morph.
+  See §0.1.
+- **AETHER NAM (2.0).** The whole Aether NAM 0.13.0 runs on the 3060 bus:
+  preamps, the NAM engine, tape, cab, converters, every EQ and compressor, the
+  SESSION bar (A–D scenes, DRIVE MORPH) and its **FMX STEMDRIVE** stage (the
+  FMX StemDrive console: stem splitter, per-stem 0..+65 dB Gain and Drive,
+  Flow `.fmx` Spaces and VST3 inserts). It can take the whole 3060 bus or a
+  track sent to the plugin's **Stems In** input. See §0.2.
+- **The NAM MATRIX drives Aether NAM (2.0).** Two more targets:
+  **AETHER DRIVE MORPH** and **AETHER SCENE**. See §0.3.
 
 Everything in SECTOR 3060 (the MPC 3060 pads, CLASSIC SEQ, LIBRARY, Ableton
 import, the S-9 ENGINE) works as before; §1–§16 are the SECTOR 3060 manual with
@@ -89,40 +93,62 @@ destinations are now:
 Sessions store each slot's model path and engine settings. A SECTOR 3060
 project opens with its model in slot A.
 
-### 0.2 FMX STEMDRIVE
+### 0.2 AETHER NAM
 
-**FMX STEMDRIVE ↗** (next to NAM MATRIX PAGE) opens the full FMX StemDrive
-console under a strip with **SOURCE** and **LEVEL**:
+**AETHER NAM ↗** (next to NAM MATRIX PAGE) opens the full Aether NAM editor
+under a strip with **SOURCE**, **LEVEL** and a readout of the scene and the
+matrix push:
 
-| SOURCE (`stems_src`) | What goes through the console |
+| SOURCE (`stems_src`) | What goes through Aether NAM |
 | --- | --- |
-| OFF (default) | Nothing. The console sleeps and costs no CPU. |
-| 3060 MIX | The whole 3060 bus (pads, S-9 ENGINE, morph). It is split, driven per stem and comes back in place of the bus. |
-| STEMS IN | The plugin's **Stems In** input (a VST3 sidechain bus). Route a track to it in the DAW. The console's output is added to the 3060 bus. |
+| OFF | Nothing. Aether NAM sleeps: no CPU, no latency, the plain SECTOR 3060 bus. |
+| 3060 MIX (default) | The whole 3060 bus (pads, S-9 ENGINE, the morph), through every Aether NAM stage that is on, back in place of the bus. |
+| STEMS IN | The plugin's **Stems In** input (a VST3 sidechain bus). Route a track to it in the DAW. Aether NAM's output is added to the 3060 bus. |
 
-**LEVEL (`stems_level`, −24 … +12 dB)** sets the console's return level. The
-console sits before SECTOR 3060's limiter. Its splitter latency is added to
-the latency the plugin reports.
+**LEVEL (`stems_level`, −24 … +12 dB)** sets the return level. Aether NAM
+sits after the morph, the output stage, the filter and the S-9 ENGINE, and
+before SECTOR 3060's limiter. Its latency (stages, FMX STEMDRIVE, hosted
+plugins) is added to the latency the plugin reports.
 
-Inside the console everything works as in FMX StemDrive 0.1.0:
+With its default settings Aether NAM is gentle on the 3060 bus: measured
++0.08 dB, with the difference 32 dB below the signal. It colours the bus more
+once you turn its stages up.
 
-- stem separator slots A and B;
-- per-stem Gain (0 … +65 dB, default 0 dB), Drive and the SSL-style strip;
-- inserts I1…I16 and master M: Flow `.fmx` Spaces (effect and instrument
-  Spaces), VST3 plugins and the built-in splitters.
+Inside the window everything works as in Aether NAM 0.13.0 (its own manual
+and README describe each view). The **STEMS** view holds **FMX STEMDRIVE**:
+On, Pre (first, into the amp) or Post (after the amp), Mix, Output and
+**OPEN CONSOLE** for the console itself. FMX instrument Spaces play the
+plugin's MIDI. Aether NAM's whole state (scenes, models, console) is saved
+with the project.
 
-An instrument Space plays the plugin's MIDI. The console's state is saved with
-the project. FMX StemDrive's own manual describes the console in full.
+**From 1.0.** A 1.0 project's FMX StemDrive console becomes Aether NAM's FMX
+STEMDRIVE stage, first in the chain. It is on if the 1.0 console was on
+(SOURCE not OFF). The SOURCE and LEVEL settings carry over. A 1.0 project
+with SOURCE OFF stays the plain bus.
 
-### 0.3 Parameters added
+### 0.3 The NAM MATRIX drives Aether NAM
+
+| Target | Each pad hit … |
+| --- | --- |
+| NAM MORPH | pushes the AETHER NAM MORPH toward D (+) or A (−); it falls back over the pad's decay. |
+| AETHER DRIVE MORPH | pushes Aether NAM's DRIVE MORPH toward molten (+) or open (−) by amount × velocity, then falls back over the pad's decay. With DRIVE MORPH off it pushes from the 50 % sweet spot, so a soft hit barely changes anything. |
+| AETHER SCENE | recalls Aether NAM's SESSION snapshot from amount × velocity: A below 25 %, B to 50 %, C to 75 %, D above. A negative amount counts from D down. The recall uses Aether's own fade (about 70 ms), so use it for section changes, not for every hit. An empty scene starts as a copy of the current one. |
+
+Set up the scenes in Aether NAM's SESSION bar first (click A–D, change the
+rig). PAD EDIT pads keep their own target and amount.
+
+### 0.4 Parameters added
 
 | ID | Name | Range |
 | --- | --- | --- |
 | `nam_morph` | NAM Morph | 0–100 % |
-| `stems_src` | Stems Source | OFF / 3060 MIX / STEMS IN |
-| `stems_level` | Stems Level | −24 … +12 dB |
+| `stems_src` | Aether NAM Source | OFF / 3060 MIX / STEMS IN (2.0: default 3060 MIX) |
+| `stems_level` | Aether NAM Level | −24 … +12 dB |
 
-`matrix_dest` now has 8 choices (last: NAM MORPH).
+`matrix_dest` has 10 choices (7 NAM MORPH, 8 AETHER DRIVE MORPH, 9 AETHER
+SCENE). A host automation lane on `matrix_dest` saved with 1.0 maps to other
+values, because the choice count changed. Projects store the value itself, so
+they open correctly.
 
 ---
 

@@ -1,8 +1,44 @@
 # Changelog - s3060-AN-Synergy
 
-s3060-AN-Synergy is SECTOR 3060 (1.5.0) with FMX StemDrive (0.1.0) and an
-AETHER NAM MORPH built in. The SECTOR 3060 and MPC 3060 history below is kept
-as it was.
+s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.13.0, FMX
+StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
+3060 history below is kept as it was.
+
+## 2.0.0 - 2026-12-20: the full Aether NAM
+
+- **The 3060 bus runs through the full Aether NAM 0.13.0.** That covers every
+  stage, the SESSION bar and its **FMX STEMDRIVE** stage (the FMX StemDrive
+  console), compiled from Aether NAM's own sources. 1.0 had a separate FMX
+  STEMDRIVE module instead.
+  - **SOURCE** (`stems_src`, now "Aether NAM Source"): OFF / 3060 MIX / STEMS
+    IN. New instances start at 3060 MIX.
+  - **LEVEL** (`stems_level`) sets the return level.
+  - With its default settings Aether NAM measures +0.08 dB on the bus.
+  - OFF is the plain bus, with no added latency.
+- **AETHER NAM window** (AETHER NAM ↗, in place of FMX STEMDRIVE ↗): Aether
+  NAM's own editor under a SOURCE / LEVEL strip with a scene and push readout.
+  The console is in its STEMS view.
+- **NAM MATRIX → Aether NAM.** Two new destinations:
+  - **AETHER DRIVE MORPH** (8): each hit pushes Aether NAM's DRIVE MORPH by
+    amount × velocity, toward molten (+) or open (−). The push falls back over
+    the pad's decay.
+  - **AETHER SCENE** (9): each hit recalls Aether NAM's snapshot A–D from
+    amount × velocity, using Aether's own fade.
+  - The 4-slot NAM MORPH stays as it was.
+- **1.0 projects:** the FMX StemDrive console moves into Aether NAM's FMX
+  STEMDRIVE stage (first in the chain, on if the 1.0 console was on). They are
+  saved again as one Aether NAM state.
+- **Fix:** PAD EDIT pads kept 7 matrix amounts for 8 destinations, so NAM
+  MORPH on a pad read the ENV DECAY amount and a restore wrote past the end.
+  Pads now keep one amount per destination (10).
+- One copy of everything: Synergy's own copies of the console and the NAM
+  loader are gone, and both come from Aether NAM.
+- Tests:
+  - 596 unit checks.
+  - Seq smoke: 102 checks, including Aether NAM on the bus, its FMX STEMDRIVE,
+    LEVEL, DRIVE MORPH push and fall, scenes D and A, session restore, 1.0
+    migration, and OFF = plain bus with no latency.
+  - NAM smoke.
 
 ## 1.0.0 - 2026-12-20: first release
 

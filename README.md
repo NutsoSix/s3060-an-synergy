@@ -2,17 +2,19 @@
 
 <img src="docs/icon.png" width="96" align="right" alt="">
 
-**SECTOR 3060 + FMX StemDrive + an Aether NAM morph, in one plugin.** A Windows
-drum sampler instrument (VST3 and a standalone app) with the MPC 3060 pads,
-CLASSIC SEQ, LIBRARY, Ableton import and the SECTOR-9 disk sampler engine of
-[SECTOR 3060](https://github.com/NutsoSix/sector-3060), plus two more machines
-on its bus.
+**SECTOR 3060 through the full Aether NAM, in one plugin.** A Windows drum
+sampler instrument (VST3 and a standalone app) with the MPC 3060 pads, CLASSIC
+SEQ, LIBRARY, Ableton import and the SECTOR-9 disk sampler engine of
+[SECTOR 3060](https://github.com/NutsoSix/sector-3060). Its bus runs through
+the whole [Aether NAM](https://github.com/NutsoSix/aether-nam) 0.13.0, with
+FMX StemDrive inside it, and through a four-slot Aether NAM morph. The NAM
+MATRIX drives both.
 
 ![s3060-AN-Synergy](docs/main.png)
 
 ## Download
 
-Get **s3060-AN-Synergy-1.0.0-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.0.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, the standalone app and the manual. A portable zip and the
 full source are on the same page. It installs next to SECTOR 3060 and shares
@@ -29,20 +31,34 @@ Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
   GPU or the CPU). **MORPH** sweeps over the loaded slots with equal-power
   blends. All loaded slots keep running, lined up in time, so the sweep is
   click-free.
-- **NAM MORPH matrix target.** The NAM MATRIX gets an eighth destination: each
+- **NAM MORPH matrix target.** The NAM MATRIX destination NAM MORPH: each
   pad hit pushes the morph by amount × velocity, and the push falls back over
   the pad's decay. With PAD EDIT, each pad can have its own target.
-- **FMX STEMDRIVE.** The
-  [FMX StemDrive](https://github.com/NutsoSix/fmx-stemdrive) console (stem
-  splitter, 0 to +65 dB Gain per stem, Flow `.fmx` Spaces and VST3 inserts)
-  runs inside the plugin. SOURCE picks **3060 MIX** (the console replaces the
-  bus) or **STEMS IN** (a track sent to the "Stems In" sidechain input, added
-  to the bus). It gets the plugin's MIDI, so instrument Spaces play.
+- **AETHER NAM (2.0).** The whole Aether NAM 0.13.0 runs on the bus: preamps,
+  the NAM engine, tape, cab, converters, every EQ and compressor, the SESSION
+  bar (A–D scenes, DRIVE MORPH) and its **FMX STEMDRIVE** stage. That stage is
+  the [FMX StemDrive](https://github.com/NutsoSix/fmx-stemdrive) console: stem
+  splitter, 0 to +65 dB Gain per stem, Flow `.fmx` Spaces and VST3 inserts.
+  **AETHER NAM ↗** opens its editor. SOURCE picks:
+  - **3060 MIX** (default): the bus goes through it.
+  - **STEMS IN**: a track sent to the "Stems In" sidechain input goes through
+    it and is added to the bus.
+  - **OFF**: the plain bus, with no latency.
+
+  It gets the plugin's MIDI, so FMX instrument Spaces play.
+- **The NAM MATRIX drives Aether NAM (2.0).**
+  - **AETHER DRIVE MORPH:** each hit pushes its DRIVE MORPH toward molten or
+    open, then falls back over the pad's decay.
+  - **AETHER SCENE:** each hit recalls its A–D scene from amount × velocity.
+
+![AETHER NAM window](docs/aether_window.png)
 
 ```
 pad hit / S-9 → bus: drive → DAC → AETHER NAM MORPH (A..D, or native)
-              → output stage → 2-pole LPF
-              → FMX STEMDRIVE (3060 MIX replaces the bus; STEMS IN is added)
+              → output stage → 2-pole LPF, + S-9
+              → AETHER NAM (FMX STEMDRIVE first or after its amp, EQs, comps,
+                preamp, NAM, tape, cab, converters)
+                (3060 MIX replaces the bus; STEMS IN is added)
               → limiter
 ```
 

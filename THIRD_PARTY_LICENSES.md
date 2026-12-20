@@ -2,12 +2,11 @@
 
 s3060-AN-Synergy includes the following components.
 
-## SECTOR 3060, FMX StemDrive and Aether NAM
+## SECTOR 3060 and Aether NAM
 
-s3060-AN-Synergy is built from the sources of SECTOR 3060 1.5.0, FMX StemDrive
-0.1.0 (FMX Host 0.5.5 + StemDrive Console 0.7.1) and the model engines of
-Aether NAM (aether/RnnModel, dsp/GpuLstm, dsp/GpuWaveNet; Noizefield /
-NutsoSix, all AGPLv3).
+s3060-AN-Synergy is built from the sources of SECTOR 3060 1.5.0 and the whole
+of Aether NAM 0.13.0. Aether NAM contains FMX StemDrive 0.1.0, which is FMX
+Host 0.5.5 + StemDrive Console 0.7.1. All are Noizefield / NutsoSix, AGPLv3.
 
 ## Wasmtime
 
@@ -92,6 +91,11 @@ Technologies GmbH.
 https://www.nuget.org/packages/Microsoft.Web.WebView2 - Copyright (C)
 Microsoft Corporation, BSD-style license (see the package's LICENSE.txt). The
 UI runs in the Microsoft Edge WebView2 Runtime that comes with Windows.
+
+## Aether NAM fonts
+
+Audiowide and Lato (SIL Open Font License 1.1), Droid Sans Mono (Apache
+License 2.0), embedded for Aether NAM's editor.
 
 ## Fonts (SIL Open Font License 1.1)
 
