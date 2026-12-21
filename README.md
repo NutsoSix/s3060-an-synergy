@@ -14,7 +14,7 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.1.0-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.2.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, s3060-AN-Synergy MO (the multi-out version), the
 standalone app and the manual. A portable zip and the
@@ -23,6 +23,24 @@ its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 2.2.0: REFERENCE SYSTEM
+
+The built-in Aether NAM is now 0.15.0. Its Cab stage gets a **Speakers**
+switch: **Guitar cab (IR file)**, as before, or **Reference system**. The
+reference system is an ultra-high-end hi-fi rig in a listening room, the "two
+million dollar sound system" kind (a house model, no IR file needed):
+
+- tall full-range towers with deep bass, a relaxed presence region and
+  ribbon-tweeter air;
+- clean, uncompressed monoblocks and preamp;
+- **Room** (early reflections for depth), **Stage** (the center stays locked,
+  the sides open up so the speakers disappear) and **Wall bass** (0 to +5 dB
+  below 90 Hz from towers near the front wall).
+
+Open the AETHER NAM window, go to the Cab page, switch it on and pick
+Speakers = Reference system. Zero latency. Old sessions keep their guitar cab.
+Both s3060-AN-Synergy and s3060-AN-Synergy MO have it.
 
 ## New in 2.1.0: s3060-AN-Synergy MO (multi-out)
 

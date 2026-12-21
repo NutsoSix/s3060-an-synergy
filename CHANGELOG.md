@@ -1,8 +1,26 @@
 # Changelog - s3060-AN-Synergy
 
-s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.14.0, FMX
+s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.15.0, FMX
 StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
 3060 history below is kept as it was.
+
+## 2.2.0 - 2026-12-21: REFERENCE SYSTEM (Aether NAM 0.15.0)
+
+The built-in Aether NAM is now 0.15.0. Its Cab stage gets a **Speakers**
+switch: **Guitar cab (IR file)**, as before, or **Reference system**. The
+reference system is an ultra-high-end hi-fi rig in a listening room, the "two
+million dollar sound system" kind (a house model, no IR file needed):
+
+- tall full-range towers with deep bass, a relaxed presence region and
+  ribbon-tweeter air;
+- clean, uncompressed monoblocks and preamp;
+- **Room** (early reflections for depth), **Stage** (the center stays locked,
+  the sides open up so the speakers disappear) and **Wall bass** (0 to +5 dB
+  below 90 Hz from towers near the front wall).
+
+Open the AETHER NAM window, go to the Cab page, switch it on and pick
+Speakers = Reference system. Zero latency. Old sessions keep their guitar cab.
+Both s3060-AN-Synergy and s3060-AN-Synergy MO have it.
 
 ## 2.1.0 - 2026-12-21: s3060-AN-Synergy MO (multi-out)
 
