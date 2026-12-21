@@ -1,8 +1,16 @@
 # Changelog - s3060-AN-Synergy
 
-s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.13.0, FMX
+s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.13.1, FMX
 StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
 3060 history below is kept as it was.
+
+## 2.0.1 - 2026-12-21: Aether NAM 0.13.1 (send bus)
+
+- Send bus: the console part now publishes its audio thread, so StemDrive
+  Return 0.8.0 (in StemDrive Console 0.7.2 / FMX StemDrive 0.1.1) can skip a
+  pointless wait when the DAW runs a Return before the console on the same
+  thread, and switch to Low after 2 buffers instead of stalling 4. The bus
+  layout is unchanged; older Returns still work.
 
 ## 2.0.0 - 2026-12-20: the full Aether NAM
 

@@ -14,7 +14,7 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.0.0-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.0.1-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, the standalone app and the manual. A portable zip and the
 full source are on the same page. It installs next to SECTOR 3060 and shares
@@ -22,6 +22,14 @@ its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 2.0.1
+
+- Send bus: the console part now publishes its audio thread, so StemDrive
+  Return 0.8.0 (in StemDrive Console 0.7.2 / FMX StemDrive 0.1.1) can skip a
+  pointless wait when the DAW runs a Return before the console on the same
+  thread, and switch to Low after 2 buffers instead of stalling 4. The bus
+  layout is unchanged; older Returns still work.
 
 ## What it adds to SECTOR 3060
 
