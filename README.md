@@ -14,14 +14,42 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.0.1-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.1.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
-It installs the VST3, the standalone app and the manual. A portable zip and the
+It installs the VST3, s3060-AN-Synergy MO (the multi-out version), the
+standalone app and the manual. A portable zip and the
 full source are on the same page. It installs next to SECTOR 3060 and shares
 its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 2.1.0: s3060-AN-Synergy MO (multi-out)
+
+A second plugin, **s3060-AN-Synergy MO**, installed next to s3060-AN-Synergy
+(same installer, on by default). The Aether NAM inside it is Aether NAM MO
+(0.14.0), so the FMX STEMDRIVE channels leave on their own DAW outputs:
+
+- **Outputs**: **Output** (the 3060 bus, as before) + **Out 2 … 9** (the pad
+  outputs, as before) + **Stem 1 … Stem 16** (one per console channel, on by
+  default).
+- **Where the stems come from**: Aether NAM's SOURCE. **3060 MIX** splits the
+  whole bus (pads, S-9, the NAM MORPH); **STEMS IN** splits the "Stems In"
+  sidechain input (a song from another track). Switch the FMX STEMDRIVE stage
+  on in the AETHER NAM window and load a splitter there.
+- **Out** on each console channel: **Direct** (default: only its Stem output),
+  **Both** (its Stem output and the bus) or **Master** (only the bus). A Stem
+  output switched off in the DAW falls back to the bus.
+- **Lined up**: the stems are delayed by the limiter after Aether NAM, so every
+  stem track stays in time with Output.
+
+**Ableton Live**: put s3060-AN-Synergy MO on a MIDI track. For each stem make
+an audio track: *Audio From* = the MIDI track → **s3060-AN-Synergy MO | Stem
+n**, *Monitor* = In. For STEMS IN, set the device's Sidechain *Audio From* to
+the song's track.
+
+s3060-AN-Synergy itself is unchanged apart from carrying Aether NAM 0.14.0's
+console update (the AUDIO IN readout).
 
 ## New in 2.0.1
 
