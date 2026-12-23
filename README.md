@@ -14,7 +14,7 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.5.0-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.6.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, s3060-AN-Synergy MO (the multi-out version), the
 standalone app and the manual. A portable zip and the
@@ -23,6 +23,30 @@ its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 2.6.0: one window, modes in one click, TRANSIENT 99 and ASR-10 PITCH
+
+- **Everything in the main window.** SEQUENCE, SWING, PROGRAM, LIBRARY, S-9 ENGINE,
+  NAM MORPH and AETHER NAM open in the plugin window, with tabs along the top to go
+  between them and back to the PADS. The plugin window keeps its size.
+- **OWN WINDOW** (top right), or a right-click on a button of the panel, still opens a page
+  as a separate window, for example on a second screen. Closing that brings it back to
+  the main window the next time you open it. Sessions with open windows reopen them.
+- **Pick a mode instead of stepping round to it.** A click on the NAM MATRIX target,
+  GRID, STEPS, EARLY, LAYOUT, or a pad's SWING or 96 PPQ shows every mode with the
+  current one lit; one more click sets it. Esc or a click elsewhere leaves it as it was.
+- **The mouse wheel steps through the modes** in both directions, on these and
+  on the engine switch and PAD SOURCE. It stops at the last one. Shift-click steps back.
+- **LAYOUT** changes the bank's pads, so it is only applied when you click its name.
+- **Fixed:** a mode could jump back for a moment, or stay on the old one, after quick
+  changes.
+- The NAM chip goes back to the page you came from (TRIM, WARP or ENV), not always TRIM.
+- **S-9 window:** LOOP and CHOKE open a menu of their modes too.
+- **The Aether NAM inside is 0.19.0:** TRANSIENT 99 (Comps > TRANSIENT) and ASR-10 PITCH
+  (on the ASR-10 view). Both are off by default, so existing sessions sound as before.
+- On the S-9 page, THROUGH THE 3060 BUS is now called THRU 3060 BUS.
+- **Fixed:** a stray character in the names of the Ableton libraries (LIBRARY).
+- Switches with two positions still change with one click.
 
 ## New in 2.5.0: MIC tab, 128 microphones
 
