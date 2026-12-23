@@ -6,7 +6,7 @@
 sampler instrument (VST3 and a standalone app) with the MPC 3060 pads, CLASSIC
 SEQ, LIBRARY, Ableton import and the SECTOR-9 disk sampler engine of
 [SECTOR 3060](https://github.com/NutsoSix/sector-3060). Its bus runs through
-the whole [Aether NAM](https://github.com/NutsoSix/aether-nam) 0.13.0, with
+the whole [Aether NAM](https://github.com/NutsoSix/aether-nam) 0.18.0, with
 FMX StemDrive inside it, and through a four-slot Aether NAM morph. The NAM
 MATRIX drives both.
 
@@ -14,7 +14,7 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.4.0-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.5.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, s3060-AN-Synergy MO (the multi-out version), the
 standalone app and the manual. A portable zip and the
@@ -23,6 +23,24 @@ its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 2.5.0: MIC tab, 128 microphones
+
+- **MIC tab in the AETHER NAM window** (in both s3060-AN-Synergy and s3060-AN-Synergy
+  MO): the whole MicVault locker, 64 studio and 64 stage microphones and Reference
+  Direct, with every MicVault control.
+- **Pre** puts the mic before Aether NAM's EQs, comps and amp; **Post** right after
+  its amp, tape and cab. **VOCALS, DRUMS, VOICE-OVER, GUITAR, STAGE** are starting
+  points that switch the mic on.
+- With SOURCE on 3060 MIX the pads and the S-9 ENGINE go through the mic; on STEMS IN
+  only the track sent to Stems In does.
+- Each scene (A-D) keeps its own microphone, so the NAM MATRIX target AETHER SCENE
+  can change mics.
+- No added latency. Off by default, so existing sessions sound as before.
+- The Aether NAM inside is 0.18.0. Its EFFECT CHAIN and INSTRUMENT slot are only in
+  Aether NAM MO itself.
+
+![The MIC tab](docs/mic_view.png)
 
 ## New in 2.4.0: finer velocity
 

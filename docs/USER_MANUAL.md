@@ -1,6 +1,6 @@
 # s3060-AN-Synergy — User Manual
 
-Version 2.0.0 (SECTOR 3060 1.5.0 + Aether NAM 0.13.0, FMX StemDrive 0.1.0 inside it) ·
+Version 2.5.0 (SECTOR 3060 + Aether NAM 0.18.0, FMX StemDrive inside it) ·
 Windows VST3 + Standalone · Built with Audio Plugin Coder (APC)
 
 s3060-AN-Synergy is SECTOR 3060 with Aether NAM built in:
@@ -114,11 +114,14 @@ With its default settings Aether NAM is gentle on the 3060 bus: measured
 +0.08 dB, with the difference 32 dB below the signal. It colours the bus more
 once you turn its stages up.
 
-Inside the window everything works as in Aether NAM 0.13.0 (its own manual
+Inside the window everything works as in Aether NAM 0.18.0 (its own manual
 and README describe each view). The **STEMS** view holds **FMX STEMDRIVE**:
 On, Pre (first, into the amp) or Post (after the amp), Mix, Output and
 **OPEN CONSOLE** for the console itself. FMX instrument Spaces play the
-plugin's MIDI. Aether NAM's whole state (scenes, models, console) is saved
+plugin's MIDI. The **MIC** view (2.5) holds 64 studio and 64 stage microphones:
+pick one, or start from VOCALS, DRUMS, VOICE-OVER, GUITAR or STAGE. **Pre** is
+before the EQs, comps and amp, **Post** right after the amp, tape and cab. It is
+off until you switch it on, and each scene keeps its own microphone. Aether NAM's whole state (scenes, models, console) is saved
 with the project.
 
 **From 1.0.** A 1.0 project's FMX StemDrive console becomes Aether NAM's FMX

@@ -1,8 +1,24 @@
 # Changelog - s3060-AN-Synergy
 
-s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.16.0, FMX
+s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.18.0, FMX
 StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
 3060 history below is kept as it was.
+
+## 2.5.0 - 2026-12-23: MIC tab, 128 microphones
+
+- **MIC tab in the AETHER NAM window** (in both s3060-AN-Synergy and s3060-AN-Synergy
+  MO): the whole MicVault locker, 64 studio and 64 stage microphones and Reference
+  Direct, with every MicVault control.
+- **Pre** puts the mic before Aether NAM's EQs, comps and amp; **Post** right after
+  its amp, tape and cab. **VOCALS, DRUMS, VOICE-OVER, GUITAR, STAGE** are starting
+  points that switch the mic on.
+- With SOURCE on 3060 MIX the pads and the S-9 ENGINE go through the mic; on STEMS IN
+  only the track sent to Stems In does.
+- Each scene (A-D) keeps its own microphone, so the NAM MATRIX target AETHER SCENE
+  can change mics.
+- No added latency. Off by default, so existing sessions sound as before.
+- The Aether NAM inside is 0.18.0. Its EFFECT CHAIN and INSTRUMENT slot are only in
+  Aether NAM MO itself.
 
 ## 2.4.0 - 2026-12-23: finer velocity
 
