@@ -4,6 +4,26 @@ s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.15.1, FMX
 StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
 3060 history below is kept as it was.
 
+## 2.3.0 - 2026-12-22: FORMANT and the pad controls work
+
+- **Fixed:** on a captured pad (**M** badge: Alt-click, or any pad opened in PAD
+  EDIT) the TUNE, DECAY, STRETCH, FORMANT and PUNCH knobs and the NAM matrix did
+  nothing. A captured pad now keeps its own values and moves with the knobs from
+  there. Knobs you do not touch leave it exactly as captured.
+- **Fixed:** the DECAY knob now also reaches pads whose decay came from a disk or
+  an Ableton preset.
+- **New FORMANT:** a real formant shift. It moves the vocal character up or down
+  and leaves the pitch, length and level alone. Before it was a mild tone bump
+  around 900 Hz, hard to hear and almost gone behind a NAM model. A session that
+  uses FORMANT will sound different; at 0 st nothing changes.
+- **Fixed:** COMPANDING could not be heard. 55 % (the default) sounds as before;
+  above it the quiet part of a hit comes up, below it drops. Sessions with
+  another setting will sound different.
+- **Fixed:** capturing a pad while the NAM matrix was on STRETCH, FORMANT or PUNCH
+  applied the matrix twice, so the pad changed when it was captured.
+- **Publisher is now NutsoSix** (was Noizefield) in the plugin and the installer.
+  Plugin IDs are unchanged, so sets and automation keep working.
+
 ## 2.2.1 - 2026-12-22: Browse no longer freezes (Aether NAM 0.15.1)
 
 - **Fixed:** in the built-in Aether NAM's FMX STEMDRIVE console, clicking

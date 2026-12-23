@@ -253,7 +253,7 @@ defaults are exact; the IDs are the stable VST3 parameter IDs.
 | Engine Mode | `engine_mode` | MPC 60 / MPC 3000 | MPC 60 | MPC 60 = 12-bit µ-law, 40 kHz nominal; MPC 3000 = 16-bit linear, 44.1 kHz nominal. Selecting a mode re-seats the DAC clock to the engine nominal. |
 | DAC Sample Rate Clock | `master_clock` | 8 000 – 48 000 Hz (250 Hz steps) | 40 000 Hz | Changes both the playback rate and the zero-order-hold stair-step rate. |
 | Analog Input Drive | `drive` | 0.0 – 20.0 dB | 6.0 dB | Pre-gain into the saturator; clearly nonlinear above ~8 dB. |
-| AD7548 Companding | `compand` | 0 – 100 % | 55 % | Depth of µ-law compression before quantisation. 0 % = linear. |
+| AD7548 Companding | `compand` | 0 – 100 % | 55 % | 55 % is the stock machine. Above it the quiet part of a hit comes up (thicker), below it the quiet part drops (drier). MPC 60 engine only. |
 | DAC Clock Jitter | `dac_jitter` | 0 – 100 % | 12 % | Clock/rail ripple. Limited to ±1 % of the hold interval, so pitch does not drift at 100 %. |
 | Lowpass Cutoff | `filter_cutoff` | 1 000 – 20 000 Hz | 14 000 Hz | Logarithmic 2-pole resonant lowpass. |
 | Filter Resonance | `resonance` | 0.5 – 10.0 Q | 2.5 | Does not self-oscillate. |
@@ -261,7 +261,7 @@ defaults are exact; the IDs are the stable VST3 parameter IDs.
 | Pad Pitch Tuning | `tuning` | −24 – +24 st | 0 st | Global transpose. Per-pad tuning is added on top. |
 | Envelope Decay | `decay` | 50 – 2 000 ms | 380 ms | ADSR decay toward the sustain level. Per-pad decay multiplier is applied on top; each pad can also store its own ADSR. |
 | Elastic Stretch Ratio | `timestretch` | 25 – 300 % | 100 % | 100 % bypasses the stretcher and plays the original sample. |
-| Formant Shift | `formant` | −12 – +12 st | 0 st | Resonant body tilt around 900 Hz. An approximation, not true formant preservation. |
+| Formant Shift | `formant` | −12 – +12 st | 0 st | Moves the vocal character (the formants) up or down. Pitch, length and level stay. |
 | Transient Punch | `punch` | 0 – 100 % | 65 % | Fast/slow transient shaper: lifts the attack by up to ~3× and leaves the sustain at the dry level. |
 | NAM Matrix Target | `matrix_dest` | 0–6 | 0 | 0 Timestretch · 1 Formant · 2 Punch · 3 Pitch · 4 Cutoff · 5 Drive · 6 Decay. |
 | NAM Matrix Amount | `matrix_amount` | −100 – +100 % | +35 % | Bipolar depth into the selected destination. |
@@ -407,12 +407,13 @@ voice is read in warped virtual source time, so a kick or snare can be stretched
 and reshaped like a sample. The canvas shows **SYNTH VOICE — WARPABLE** when the
 selected pad has no sample.
 
-Formant is implemented as a resonant body tilt around 900 Hz (±12 semitones,
-clamped to 180 Hz – 5.2 kHz), not as spectral-envelope preservation.
+Formant finds the spectral envelope of the hit (linear prediction) and moves it
+up or down by ±12 semitones. The pitch, the length and the level stay.
 
 The selected pad can freeze its own timestretch, formant, punch, matrix, pitch,
 decay and ADSR values with **Alt-click** (see §5). Press Shift-right-click to
-let it follow the live knobs again.
+let it follow the live knobs again. A captured pad still answers the main knobs:
+it moves by as much as you turn them, starting from its captured values.
 
 ---
 
@@ -529,7 +530,8 @@ Pad groove does not capture the pad's sound settings.
   that the sample fades out at that fraction of its length. A pad whose ENV
   sustain was lowered uses the absolute decay in ms.
 - TUNING, FORMANT, PUNCH and STRETCH (and their NAM matrix routes) change a
-  pad while it is playing, unless the pad has captured memory (Alt-click).
+  pad while it is playing. A pad with captured memory (Alt-click) moves by the
+  same turn, from its own captured value.
 
 ### Ableton Live
 
@@ -901,7 +903,7 @@ Designed and built with Audio Plugin Coder (APC) and JUCE.
 
 s3060-AN-Synergy merges SECTOR 3060 (MPC 3060 + SECTOR-9), FMX StemDrive
 (FMX Host + StemDrive Console) and the model engines of Aether NAM, all
-Noizefield / NutsoSix projects. SECTOR 3060 is an original product. "MPC" is a trademark of its owner; this
+NutsoSix projects. SECTOR 3060 is an original product. "MPC" is a trademark of its owner; this
 instrument uses the name as a working product name only and claims no
 affiliation.
 
@@ -909,4 +911,4 @@ s3060-AN-Synergy is free software under the GNU Affero General Public License v3
 (`LICENSE.txt`), with no warranty. Its source code comes with every release. Third-party components and their
 licenses: `THIRD_PARTY_LICENSES.md`.
 
-© 2026 Noizefield — https://noizefield.com
+© 2026 NutsoSix — https://github.com/NutsoSix/s3060-an-synergy

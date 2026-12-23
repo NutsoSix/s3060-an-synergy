@@ -6,7 +6,7 @@ s3060-AN-Synergy includes the following components.
 
 s3060-AN-Synergy is built from the sources of SECTOR 3060 1.5.0 and the whole
 of Aether NAM 0.13.0. Aether NAM contains FMX StemDrive 0.1.0, which is FMX
-Host 0.5.5 + StemDrive Console 0.7.1. All are Noizefield / NutsoSix, AGPLv3.
+Host 0.5.5 + StemDrive Console 0.7.1. All are NutsoSix, AGPLv3.
 
 ## Wasmtime
 

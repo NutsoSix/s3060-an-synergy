@@ -14,7 +14,7 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.2.1-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.3.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, s3060-AN-Synergy MO (the multi-out version), the
 standalone app and the manual. A portable zip and the
@@ -23,6 +23,22 @@ its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 2.3.0: FORMANT and the pad controls work
+
+- **Fixed:** on a captured pad (**M** badge) the TUNE, DECAY, STRETCH, FORMANT and
+  PUNCH knobs and the NAM matrix did nothing. The pad keeps its own values and now
+  moves with the knobs from there.
+- **New FORMANT:** a real formant shift. It moves the vocal character up or down
+  and leaves the pitch, length and level alone.
+- **Fixed:** COMPANDING can be heard. 55 % (the default) sounds as before.
+- **Fixed:** the DECAY knob also reaches pads whose decay came from a disk or an
+  Ableton preset, and capturing a pad no longer applies the NAM matrix twice.
+- The publisher is NutsoSix. Plugin IDs are unchanged, so sets keep working.
+
+Sessions that use FORMANT, a COMPANDING setting other than 55 %, or captured pads
+with the knobs moved will sound different. FORMANT uses about 1.5 to 1.8 % of a
+CPU core per sounding voice while it is off zero.
 
 ## New in 2.2.1: Browse no longer freezes (Aether NAM 0.15.1)
 
