@@ -1,8 +1,15 @@
 # Changelog - s3060-AN-Synergy
 
-s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.15.1, FMX
+s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.15.2, FMX
 StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
 3060 history below is kept as it was.
+
+## 2.3.1 - 2026-12-23: PAD EDIT shows a captured pad as it plays
+
+- **Fixed:** 2.3.0 shipped with the page of 2.2.1. Switching PAD EDIT on after
+  turning the main knobs showed a captured pad's old values, and the FORMANT help
+  text in the NAM matrix was the old one. The sound is the same as in 2.3.0.
+- The Aether NAM inside is 0.15.2 (only the version and publisher name changed).
 
 ## 2.3.0 - 2026-12-22: FORMANT and the pad controls work
 
