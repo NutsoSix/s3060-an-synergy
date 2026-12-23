@@ -14,7 +14,7 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.2.0-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.2.1-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, s3060-AN-Synergy MO (the multi-out version), the
 standalone app and the manual. A portable zip and the
@@ -23,6 +23,18 @@ its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 2.2.1: Browse no longer freezes (Aether NAM 0.15.1)
+
+- **Fixed:** in the built-in Aether NAM's FMX STEMDRIVE console, clicking
+  **+ insert** or **Browse...** could freeze the plugin until you clicked
+  outside the DAW, and then needed a second click. The first click now opens
+  the menu and nothing is blocked.
+- **Fixed:** every file window (samples, programs, NAM models, disk images,
+  folders, VST3 and .fmx files) now belongs to the window it was opened from and
+  comes to the front. Before, one could open behind the DAW, and the plugin then
+  ignored clicks on its load buttons.
+- The sound and saved sessions are unchanged.
 
 ## New in 2.2.0: REFERENCE SYSTEM
 

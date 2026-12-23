@@ -1,8 +1,20 @@
 # Changelog - s3060-AN-Synergy
 
-s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.15.0, FMX
+s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.15.1, FMX
 StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
 3060 history below is kept as it was.
+
+## 2.2.1 - 2026-12-22: Browse no longer freezes (Aether NAM 0.15.1)
+
+- **Fixed:** in the built-in Aether NAM's FMX STEMDRIVE console, clicking
+  **+ insert** or **Browse...** could freeze the plugin until you clicked
+  outside the DAW, and then needed a second click. The first click now opens
+  the menu and nothing is blocked.
+- **Fixed:** every file window (samples, programs, NAM models, disk images,
+  folders, VST3 and .fmx files) now belongs to the window it was opened from and
+  comes to the front. Before, one could open behind the DAW, and the plugin then
+  ignored clicks on its load buttons.
+- The sound and saved sessions are unchanged.
 
 ## 2.2.0 - 2026-12-21: REFERENCE SYSTEM (Aether NAM 0.15.0)
 
