@@ -14,7 +14,7 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.3.1-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.4.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, s3060-AN-Synergy MO (the multi-out version), the
 standalone app and the manual. A portable zip and the
@@ -23,6 +23,14 @@ its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 2.4.0: finer velocity
+
+- **Velocity finer than 127 steps.** When the DAW sends it (MIDI 2.0 keyboards,
+  VST3 hosts with high-resolution velocity, or MIDI CC 88), the pads play it as
+  it is, and the sequencer records and keeps it. Changing a note's velocity by
+  hand sets a plain 1-127 value again. MIDI file export stays 1-127.
+- Ordinary MIDI and existing sessions play as before.
 
 ## New in 2.3.1: PAD EDIT shows a captured pad as it plays
 

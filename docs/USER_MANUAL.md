@@ -489,6 +489,12 @@ native path in place and reports the error.
 
 ## 9. MPC groove, imported samples and Ableton (v1.4.0)
 
+### Finer velocity (MIDI 2.0)
+Velocity finer than the 127 steps of MIDI 1.0 is played as sent and recorded by
+the sequencer, when your DAW passes it to the plugin (or a controller sends
+CC 88). There is nothing to switch on. A velocity you set by hand in STEP or GRID
+is a plain 1-127 value.
+
 ### MPC swing on DAW MIDI
 
 SWING now moves the notes your DAW sends, the way the MPC60 and MPC3000 do:

@@ -1,8 +1,16 @@
 # Changelog - s3060-AN-Synergy
 
-s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.15.2, FMX
+s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.16.0, FMX
 StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
 3060 history below is kept as it was.
+
+## 2.4.0 - 2026-12-23: finer velocity
+
+- **Velocity finer than 127 steps.** When the DAW sends it (MIDI 2.0 keyboards,
+  VST3 hosts with high-resolution velocity, or MIDI CC 88), the pads play it as
+  it is, and the sequencer records and keeps it. Changing a note's velocity by
+  hand sets a plain 1-127 value again. MIDI file export stays 1-127.
+- Ordinary MIDI and existing sessions play as before.
 
 ## 2.3.1 - 2026-12-23: PAD EDIT shows a captured pad as it plays
 
