@@ -4,6 +4,14 @@ s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.19.0, FMX
 StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
 3060 history below is kept as it was.
 
+## 2.7.2 - 2026-12-24: more Kurzweil discs open
+
+- **Fixed: some Kurzweil CDs gave an error when mounted.** Two more layouts are read, as
+  .iso and as raw .bin: hard-disk images, where the Kurzweil disk is inside a partition,
+  and ordinary computer CDs with .KRZ / .K25 / .K26 banks as files.
+- Programs that use sounds from another bank on the disc are still left out. Their samples
+  can be loaded.
+
 ## 2.7.1 - 2026-12-24: disks named by their maker
 
 - **Fixed: E-mu and Kurzweil disks, and Ableton kits, were called ROLAND** in the S-9

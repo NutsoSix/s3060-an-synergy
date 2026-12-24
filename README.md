@@ -14,7 +14,7 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.7.1-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.7.2-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, s3060-AN-Synergy MO (the multi-out version), the
 standalone app and the manual. A portable zip and the
@@ -23,6 +23,14 @@ its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 2.7.2: more Kurzweil discs open
+
+- **Fixed: some Kurzweil CDs gave an error when mounted.** Two more layouts are read, as
+  .iso and as raw .bin: hard-disk images, where the Kurzweil disk is inside a partition,
+  and ordinary computer CDs with .KRZ / .K25 / .K26 banks as files.
+- Programs that use sounds from another bank on the disc are still left out. Their samples
+  can be loaded.
 
 ## New in 2.7.1: disks named by their maker
 
