@@ -4,6 +4,21 @@ s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.19.0, FMX
 StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
 3060 history below is kept as it was.
 
+## 2.8.0 - 2026-12-24: MPC and S-9 on one main page
+
+- **New: an MPC / S-9 switch on the main page.** The 16 pads stay; the wave screen, the knobs
+  and both lower panels change to the S-9's:
+  - the pad's wave with its loop: drag across it to loop, drag an edge to move it; UNDO;
+  - TUNE, LEVEL, PAN, ATTACK, DECAY, SUSTAIN, RELEASE, CUTOFF and RESO of the S-9 pad, S-9 DRIVE and
+    S-9 OUT. Right-click a knob for MIDI learn;
+  - the disk list: MOUNT DISK, click to listen, double-click or drag onto a pad to load, FIND by name;
+  - the vintage DACs, the pad's output and choke group, and the keys pad;
+  - buttons that open CHOP, LAYERS, STRETCH, MOD and the other S-9 pages in this window.
+- On the S-9 side a click plays the S-9 pad. MIDI still follows PAD SOURCE.
+- MORPH A–D and AETHER NAM stay one click away, next to ANVIL.
+- One selected pad: the S-9 pages open on the pad chosen on the main page, and the other way round.
+- The main page is kept as you left it while another page is open.
+
 ## 2.7.3 - 2026-12-24: black pages fixed, more Kurzweil programs
 
 - **Fixed: the S-9 ENGINE and NAM MORPH pages could turn into a black box inside a DAW.** They are now
