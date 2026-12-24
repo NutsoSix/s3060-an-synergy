@@ -1,6 +1,6 @@
 # s3060-AN-Synergy — User Manual
 
-Version 2.6.0 (SECTOR 3060 + Aether NAM 0.19.0, FMX StemDrive inside it) ·
+Version 2.7.0 (SECTOR 3060 + Aether NAM 0.19.0, FMX StemDrive inside it) ·
 Windows VST3 + Standalone · Built with Audio Plugin Coder (APC)
 
 s3060-AN-Synergy is SECTOR 3060 with Aether NAM built in:
@@ -205,7 +205,7 @@ resource files to keep together.
 
 ## 3. Interface
 
-**One window.** SEQUENCE, SWING, PROGRAM, LIBRARY, S-9 ENGINE, NAM MORPH and
+**One window.** SEQUENCE, SWING, PROGRAM, ANVIL, LIBRARY, S-9 ENGINE, NAM MORPH and
 AETHER NAM open inside the plugin window. The tabs along the top go from page to
 page, and **PADS** goes back to the faceplate. **OWN WINDOW** (top right), or a
 right-click on the page's button on the faceplate, opens the page as a separate
@@ -660,6 +660,41 @@ every change can be undone by changing it back.
   TUNE, LEVEL.
 - **16 LEVELS**: the 16 pads play the source pad at 16 velocities, tunings
   (−12 … +10.5 st), decays or filter settings. Recorded notes keep their level.
+
+### The ANVIL page
+
+The sound controls of the Anvil drum synth, for each of the 64 pads of the
+active program. Open it with **ANVIL** on the faceplate or its tab. It opens on
+the pad selected on the faceplate.
+
+- Click a pad to play and select it. **ANVIL ON / OFF** switches the controls on
+  for that pad; turning a knob switches them on too. Pads that use them show
+  ANVIL. Off, the pad plays as it always did and the settings are kept.
+- **START FROM** loads Anvil's own settings for a kind of drum (KICK, SNARE,
+  CLAP, CLOSED HAT, OPEN HAT, TOM, RIM, FM PERC, MODAL). SAMPLE adds the drive,
+  steel and snap and leaves the pitch alone; NEUTRAL puts every knob at rest.
+- **PITCH**: the hit starts DROP semitones away and lands on the pad's pitch in
+  TIME.
+- **BODY + NOISE**: BLEND goes from the pad's sound to noise, NOISE sets how loud
+  that noise is. NOISE does nothing while BLEND is at 0.
+- **FILTER + STEEL**: CUTOFF is the filter and the pitch the steel resonators
+  ring at, RESO the resonance and how much the steel rings. LP, BP, HP or NOTCH.
+- **DRIVE + FOLD**: DRIVE is saturation and also brings in a wavefolder; MIX goes
+  from clean to driven. OVERSAMPLE off is Anvil's own sound; 2x and 4x take the
+  harshness out of high drive and use more CPU.
+- **TRANSIENT**: ATTACK for more or less snap, SUSTAIN for more or less body.
+- **VELOCITY TO**: how hard you play moves PITCH, DECAY, CUTOFF, DRIVE and SNAP,
+  up or down. A medium hit (64) changes nothing.
+- **COPY**, **PASTE** and **TO WHOLE BANK** carry the settings to other pads.
+- Knobs: drag up or down (Shift for fine), scroll, double-click for the default,
+  or click the number and type.
+
+A pad with ANVIL on always has a little of its steel ring and a short click, as in
+Anvil, even in NEUTRAL. The pad's TUNE, LEVEL, MUTE GROUP, OUTPUT and decay
+work as before; ANVIL sits after the pad's PUNCH and before its LEVEL. DROP,
+BLEND, NOISE, and VELOCITY to PITCH and DECAY are taken at each hit, the other
+knobs also move a sound that is playing. These settings are not DAW automation
+parameters.
 
 ### Separate outputs
 
