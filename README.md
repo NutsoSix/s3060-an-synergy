@@ -14,7 +14,7 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.8.0-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.9.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, s3060-AN-Synergy MO (the multi-out version), the
 standalone app and the manual. A portable zip and the
@@ -23,6 +23,21 @@ its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 2.9.0: MPC, S-9 and NAM on one page
+
+- **The MPC / S-9 switch is gone: everything is on the main page at once.** Both waves, all 22
+  knobs (smaller, with their values under them), the sample pool and the disk list, the S-9's DACs
+  and pages, the NAM matrix and the pads.
+- **New: the NAM square.** Load a model into each corner (A, B, C, D) and drag the point to blend all
+  four. Click a corner's button to load, clear or hear only that model, or drop a model file on it.
+  The A to D line is the slider below; the one you moved last is the one you hear.
+- New parameters for automation: NAM Morph Mode (LINE / SQUARE), NAM Morph X, NAM Morph Y.
+- **New: S-9 → NAM on the main page.** The S-9 through the MPC's drive, DAC, NAM and filter. On in
+  new instances; saved projects keep the setting they had.
+- Pads play what PAD SOURCE says and show both sounds when a pad has two. Right-click clears the
+  sound that plays, and asks when there are two.
+- NAM MATRIX and GROOVE open over both waves, larger than before.
 
 ## New in 2.8.0: MPC and S-9 on one main page
 

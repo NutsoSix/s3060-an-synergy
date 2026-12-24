@@ -4,6 +4,21 @@ s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.19.0, FMX
 StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
 3060 history below is kept as it was.
 
+## 2.9.0 - 2026-12-24: MPC, S-9 and NAM on one page
+
+- **The MPC / S-9 switch is gone: everything is on the main page at once.** Both waves, all 22
+  knobs (smaller, with their values under them), the sample pool and the disk list, the S-9's DACs
+  and pages, the NAM matrix and the pads.
+- **New: the NAM square.** Load a model into each corner (A, B, C, D) and drag the point to blend all
+  four. Click a corner's button to load, clear or hear only that model, or drop a model file on it.
+  The A to D line is the slider below; the one you moved last is the one you hear.
+- New parameters for automation: NAM Morph Mode (LINE / SQUARE), NAM Morph X, NAM Morph Y.
+- **New: S-9 → NAM on the main page.** The S-9 through the MPC's drive, DAC, NAM and filter. On in
+  new instances; saved projects keep the setting they had.
+- Pads play what PAD SOURCE says and show both sounds when a pad has two. Right-click clears the
+  sound that plays, and asks when there are two.
+- NAM MATRIX and GROOVE open over both waves, larger than before.
+
 ## 2.8.0 - 2026-12-24: MPC and S-9 on one main page
 
 - **New: an MPC / S-9 switch on the main page.** The 16 pads stay; the wave screen, the knobs

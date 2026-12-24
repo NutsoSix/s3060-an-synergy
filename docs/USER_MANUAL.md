@@ -1,6 +1,6 @@
 # s3060-AN-Synergy — User Manual
 
-Version 2.8.0 (SECTOR 3060 + Aether NAM 0.19.0, FMX StemDrive inside it) ·
+Version 2.9.0 (SECTOR 3060 + Aether NAM 0.19.0, FMX StemDrive inside it) ·
 Windows VST3 + Standalone · Built with Audio Plugin Coder (APC)
 
 s3060-AN-Synergy is SECTOR 3060 with Aether NAM built in:
@@ -34,9 +34,10 @@ licensed from Akai Professional or Flow.
 
 ### 0.1 AETHER NAM MORPH
 
-The pool panel's NAM row is now **LOAD A · BYPASS · MORPH A–D**.
+On the main page: the NAM square with a button per corner (§3), **BYPASS**, and
+**MORPH A–D** for the page below.
 
-- **LOAD A** (or a model dropped on the NAM badge) loads slot A.
+- A corner's button loads that slot; a model dropped on the NAM badge goes to slot A.
 - **MORPH A–D** opens the morph window: one row per slot with
   **LOAD…**, **ENGINE** and **CLEAR**, a blend meter, the **MORPH** slider and
   **BYPASS**.
@@ -95,7 +96,7 @@ project opens with its model in slot A.
 
 ### 0.2 AETHER NAM
 
-**AETHER NAM** (next to NAM MATRIX PAGE) opens the full Aether NAM editor
+**AETHER NAM** (under S-9 → NAM) opens the full Aether NAM editor
 under a strip with **SOURCE**, **LEVEL** and a readout of the scene and the
 matrix push:
 
@@ -229,24 +230,44 @@ accents and a green NAM Matrix LCD.
 | **16 Velocity Pads** | Current bank's pads, keyboard labels, MIDI 36–51, memory badge |
 | **Sample Pool** | Per-bank load count, LOAD and CLEAR |
 
-### The MPC / S-9 switch (v2.8.0)
+### One page for the MPC, the S-9 and NAM (v2.9.0)
 
-The two buttons under the name choose whose controls the main page shows. The
-16 pads, PAD SOURCE, the page buttons and the meter stay where they are.
-The switch changes only the page: MIDI goes on following PAD SOURCE and ROUTE.
+Every control of both engines is on the main page. The selected pad is the same
+for both: the MPC's controls work on its MPC sound, the S-9's on its S-9 sound.
 
-| On S-9 | What it does |
+| Where | What |
 | --- | --- |
-| Wave | The selected S-9 pad with its loop. Drag across it to set a loop; drag an edge to move it. **LOOP** picks off, forward, alternate or until release. **PLAY**, **LOAD WAV**, **CHOP**, **CLEAR**, **UNDO** (also Ctrl+Z). |
-| Knobs | TUNE, LEVEL, PAN, ATTACK, DECAY, SUSTAIN, RELEASE, CUTOFF and RESO of the selected S-9 pad; S-9 DRIVE and S-9 OUT for the whole engine. Drag, wheel, Shift = fine, double-click = default, right-click = MIDI learn. |
-| Disk list | **MOUNT DISK** opens sampler disk images, CDs and Ableton files. Click a disk to open it. Click a sample to listen; double-click it, press **→ PAD** or drag it onto a pad to load it. A program goes on the keys. Type in **FIND** to search the disk. **LOAD FOLDER** fills the 16 pads. |
-| Right panel | The vintage DAC, the pad's output and choke group, the pad the keys play, and buttons for CHOP, LAYERS, STRETCH, MOD, PRINT and the other S-9 pages. |
-| MORPH, AETHER | Next to ANVIL: the AETHER NAM MORPH and AETHER NAM pages (right-click = own window). |
-| Pads | Click = play and select the S-9 pad, whatever PAD SOURCE says. Right-click = clear it (UNDO brings it back). Drop a sound file on a pad to load it: a copy is kept in `Documents\SECTOR-9\Dropped`, so the session finds it again. With a program on the keys, the pads play its notes (C1 up, by bank); choose S-9 P+K to have the pads and the program together. |
+| Screen, top | The MPC wave: TRIM, WARP, ENV, DEL, LOAD MPC. |
+| Screen, bottom | The S-9 wave. Drag across it to set the loop, drag an edge to move it. ▶ S-9 PAD, LOOP type, LOAD S-9, CHOP, CLEAR S-9, UNDO (Ctrl+Z). |
+| Knobs, left | The MPC's eleven knobs. |
+| Knobs, right | The S-9 pad's TUNE to RESO, and the S-9's DRIVE and OUT. Right-click = MIDI learn. |
+| Left panel | LOAD MPC and CLEAR ALL (MPC pads); MOUNT DISK, FOLDER, → PAD and the disk list (S-9). Click = listen, double-click or drag onto a pad = load. Below: the S-9 pages and the other pages. |
+| Right panel | The NAM square, S-9 → NAM, the S-9's DACs, pad output, choke and keys pad, PAD SOURCE, the NAM MATRIX target and amount, the MPC engine. |
 
-Clicks on the S-9 side are recorded when the record track's PROGRAM is S-9 ENGINE.
-To load a new sound onto a pad without losing the old one, use another pad:
-loading replaces the pad's sound, and UNDO brings it back.
+- A pad click plays what **PAD SOURCE** says. A second, smaller name on a pad is
+  the sound it holds in the other engine.
+- Right-click clears the sound the pad plays. With MPC + S-9 or S-9 KEYS, where
+  two sounds can be in play, a menu asks which.
+- A file dropped on a pad goes to the MPC, or to the S-9 when PAD SOURCE is S-9
+  PADS or S-9 P+K. Dropped on the S-9 wave it always goes to the S-9.
+- **▶ MATRIX** (NAM MATRIX) and GROOVE cover both waves while they are open.
+
+### The NAM square (v2.9.0)
+
+Corners: **A** top left, **B** top right, **C** bottom left, **D** bottom right.
+
+- Click a corner's button to load a model, or drop a `.nam` / `.json` file on it.
+  With a model in it: HEAR ONLY, LOAD ANOTHER, CLEAR, ENGINE SETTINGS.
+- Drag in the square to blend. Double-click = the middle, right-click = jump to a
+  corner. The ring is the point you set; the bright dot is what you hear, with the
+  pads' NAM MORPH pushes (+ toward D, − toward A).
+- The blend is equal power, so the level holds. An empty corner gives its share to
+  the others.
+- **MORPH A–D** under the square is the older line from A to D (§0.1). Moving it
+  switches from the square to the line; dragging in the square switches back.
+  For automation: *NAM Morph Mode*, *NAM Morph X*, *NAM Morph Y*, *NAM Morph*.
+- **S-9 → NAM** sends the S-9 through the MPC's drive, DAC, NAM and filter. Off,
+  it goes past them. On in new instances; saved projects keep their setting.
 
 ### Mouse and keyboard
 
@@ -457,7 +478,7 @@ destination list is:
 
 > **s3060-AN-Synergy:** the bus model below is now the AETHER NAM MORPH
 > (§0.1): four Aether NAM slots instead of one model, `.json` models too, and
-> GPU Accel. LOAD .NAM is now LOAD A, and BYPASS keeps the models.
+> GPU Accel. LOAD .NAM is now the corner buttons A–D, and BYPASS keeps the models.
 
 **Real neural inference:** a selected `.nam` file is parsed and run on the
 vendored NeuralAmpModelerCore (WaveNet/A2, LSTM, ConvNet, Slimmable and
@@ -876,7 +897,7 @@ counts those pads; load the file TO S-9 for all their zones.
 
 ### 12.1 PAD SOURCE: switch and merge the pads (v1.2.0)
 
-The **PAD SOURCE** column, right of the jog wheel, sets what the 16 main pads
+The **PAD SOURCE** buttons in the right panel sets what the 16 main pads
 play: your clicks, and the MIDI that ROUTE gives the pads (channel 1 by
 default). MIDI that ROUTE sends to S-9 is not changed.
 
@@ -937,7 +958,7 @@ them back on the engine. The setting is saved with the project.
 | Import refuses a file | Only WAV, AIFF, FLAC and OGG are supported; MP3 is intentionally disabled. Imports are capped at 15 minutes and dropped files at 384 MB. |
 | Stretched material sounds granular | Expected: time-domain OLA. Return `timestretch` to 100 % and remove extreme warp pins for the untouched sample. |
 | NAM badge says LOAD FAILED | Hover the badge for the reason. Check the file is a standard `.nam` model and still exists at the saved path. |
-| No NAM character | Load a model with **LOAD A** or in the morph window; with no model (or BYPASS on) the native saturator is used. |
+| No NAM character | Load a model with corner button **A** or in the morph window; with no model (or BYPASS on) the native saturator is used. |
 | MORPH does nothing | Only slots with a model take part. With one model, MORPH has nothing to blend. |
 | Morph costs too much CPU | Every loaded slot runs all the time. CLEAR the slots you don't use, or turn GPU Accel on in a slot's ENGINE panel. |
 | FMX STEMDRIVE window is blank | Close it and open it again with the chip. Check that the WebView2 Runtime is installed. |
