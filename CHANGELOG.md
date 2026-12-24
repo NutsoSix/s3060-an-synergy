@@ -4,6 +4,14 @@ s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.19.0, FMX
 StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
 3060 history below is kept as it was.
 
+## 2.7.1 - 2026-12-24: disks named by their maker
+
+- **Fixed: E-mu and Kurzweil disks, and Ableton kits, were called ROLAND** in the S-9
+  ENGINE's disk browser and LIBRARY. They now say E-MU, KURZWEIL, and ABLETON. Only the
+  name was wrong: the disks loaded and played as they should.
+- The S-9 LIBRARY has a filter button and a group for each of the three. Long names are
+  no longer cut off in its FAMILY column.
+
 ## 2.7.0 - 2026-12-23: Anvil's sound controls on the pads
 
 - **New: the ANVIL page.** The sound controls of the Anvil drum synth, on every pad:

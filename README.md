@@ -14,7 +14,7 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.7.0-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.7.1-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, s3060-AN-Synergy MO (the multi-out version), the
 standalone app and the manual. A portable zip and the
@@ -23,6 +23,14 @@ its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 2.7.1: disks named by their maker
+
+- **Fixed: E-mu and Kurzweil disks, and Ableton kits, were called ROLAND** in the S-9
+  ENGINE's disk browser and LIBRARY. They now say E-MU, KURZWEIL, and ABLETON. Only the
+  name was wrong: the disks loaded and played as they should.
+- The S-9 LIBRARY has a filter button and a group for each of the three. Long names are
+  no longer cut off in its FAMILY column.
 
 ## New in 2.7.0: Anvil's sound controls on the pads
 
