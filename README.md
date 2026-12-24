@@ -14,7 +14,7 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.7.2-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.7.3-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, s3060-AN-Synergy MO (the multi-out version), the
 standalone app and the manual. A portable zip and the
@@ -23,6 +23,15 @@ its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 2.7.3: black pages fixed, more Kurzweil programs
+
+- **Fixed: the S-9 ENGINE and NAM MORPH pages could turn into a black box inside a DAW.** They are now
+  drawn the way their own windows always were.
+- **New: Kurzweil programs that play sounds from other banks on the disc.** They are
+  matched through the disc's own load lists (.MAC files), as on a K2000 / K2500.
+- Programs in a bank that no load list names are still left out, and so are the
+  K2000's built-in (ROM) sounds.
 
 ## New in 2.7.2: more Kurzweil discs open
 

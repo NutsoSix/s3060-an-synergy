@@ -4,6 +4,15 @@ s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.19.0, FMX
 StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
 3060 history below is kept as it was.
 
+## 2.7.3 - 2026-12-24: black pages fixed, more Kurzweil programs
+
+- **Fixed: the S-9 ENGINE and NAM MORPH pages could turn into a black box inside a DAW.** They are now
+  drawn the way their own windows always were.
+- **New: Kurzweil programs that play sounds from other banks on the disc.** They are
+  matched through the disc's own load lists (.MAC files), as on a K2000 / K2500.
+- Programs in a bank that no load list names are still left out, and so are the
+  K2000's built-in (ROM) sounds.
+
 ## 2.7.2 - 2026-12-24: more Kurzweil discs open
 
 - **Fixed: some Kurzweil CDs gave an error when mounted.** Two more layouts are read, as

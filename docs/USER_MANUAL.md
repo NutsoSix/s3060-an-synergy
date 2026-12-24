@@ -1,6 +1,6 @@
 # s3060-AN-Synergy — User Manual
 
-Version 2.7.2 (SECTOR 3060 + Aether NAM 0.19.0, FMX StemDrive inside it) ·
+Version 2.7.3 (SECTOR 3060 + Aether NAM 0.19.0, FMX StemDrive inside it) ·
 Windows VST3 + Standalone · Built with Audio Plugin Coder (APC)
 
 s3060-AN-Synergy is SECTOR 3060 with Aether NAM built in:
