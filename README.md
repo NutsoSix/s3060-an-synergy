@@ -14,7 +14,7 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.9.0-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-2.9.1-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, s3060-AN-Synergy MO (the multi-out version), the
 standalone app and the manual. A portable zip and the
@@ -23,6 +23,11 @@ its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 2.9.1: sounds load on the pad you clicked
+
+- **Fixed: a sound loaded right after clicking a pad could land on the pad selected before it.**
+  This happened when the computer was busy. The bank buttons had the same problem.
 
 ## New in 2.9.0: MPC, S-9 and NAM on one page
 

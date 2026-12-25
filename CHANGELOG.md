@@ -4,6 +4,11 @@ s3060-AN-Synergy is SECTOR 3060 (1.5.0) with Aether NAM (0.19.0, FMX
 StemDrive inside) and an AETHER NAM MORPH built in. The SECTOR 3060 and MPC
 3060 history below is kept as it was.
 
+## 2.9.1 - 2026-12-24: sounds load on the pad you clicked
+
+- **Fixed: a sound loaded right after clicking a pad could land on the pad selected before it.**
+  This happened when the computer was busy. The bank buttons had the same problem.
+
 ## 2.9.0 - 2026-12-24: MPC, S-9 and NAM on one page
 
 - **The MPC / S-9 switch is gone: everything is on the main page at once.** Both waves, all 22
