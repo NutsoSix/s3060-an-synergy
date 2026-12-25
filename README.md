@@ -14,7 +14,7 @@ MATRIX drives both.
 
 ## Download
 
-Get **s3060-AN-Synergy-2.9.1-Windows-Setup.exe** from the
+Get **s3060-AN-Synergy-3.0.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/s3060-an-synergy/releases/latest).
 It installs the VST3, s3060-AN-Synergy MO (the multi-out version), the
 standalone app and the manual. A portable zip and the
@@ -23,6 +23,25 @@ its `Documents\SECTOR3060` folders.
 
 Requirements: Windows 10/11 x64 and the Microsoft Edge WebView2 Runtime
 (built into Windows 11). A DirectX 12 GPU is optional, for GPU NAM slots.
+
+## New in 3.0.0: one sound per pad
+
+- **One sound per pad.** The MPC pads and the S-9 pads are the same 16 pads (in every bank): one
+  wave, one LOAD, one CLEAR and one UNDO. Every MPC and S-9 control works on that sound.
+- **All 22 knobs in one row, grouped by what they do**: pitch, level, envelope, filter, drive, swing,
+  out. Where both engines had the same knob, the two stand side by side: TUNE ALL turns every pad,
+  PAD TUNE the selected one.
+- **New: LOOP on the wave.** Drag across the wave to loop a pad, drag an edge to move it. Forward,
+  alternate, or until release. Loops from sampler disks come along.
+- **New: a pad can be a key.** KEY gives a pad a note; 16 PADS turns the bank into 16 keys. KEYS sets
+  what the keys play: the disk program, or the selected pad's sound, pitched.
+- **New for every pad: the S-9's filter, its MOD page and its vintage DACs.** PAD → DAC and PAD → NAM
+  send a pad through them or past them. Stereo sounds stay stereo, or can be made mono.
+- Projects that hold sounds on the S-9's own pads open as they were. **MERGE** moves those pads onto
+  free pads of the program, with their loops, knobs, MOD and sequencer tracks.
+- **Fixed: a sound loaded on a pad of the built-in kit took over that drum's tuning and pan.** The
+  first sound on a pad now plays at its own pitch, centred.
+- **Fixed: reopening a project or program lost a pad's own SUSTAIN and DECAY.**
 
 ## New in 2.9.1: sounds load on the pad you clicked
 
